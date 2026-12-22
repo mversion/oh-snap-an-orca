@@ -6,12 +6,15 @@
   const ICON = `data:image/svg+xml,${encodeURIComponent(
     '<svg width="24" height="24" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">' +
     '<rect width="128" height="128" rx="28" fill="#1b6fb5"/>' +
-    '<path d="M30 104C24 70 34 38 66 24c16-7 33-4 41 7 4 6 3 12-3 15-9 5-16 11-19 22-3 13-2 24 1 36z" fill="#12233f"/>' +
+    '<g transform="translate(-2 -14)">' +
+    '<path d="M29 95C24 67 36 37 66 24c16-7 33-4 41 7 4 6 3 12-3 15-9 5-16 11-19 22-3 11-2 18 0 27z" fill="#12233f"/>' +
     '<path d="M47 50C38 44 27 45 16 54c10 1 18 6 24 13z" fill="#12233f"/>' +
-    '<path d="M104 46c-9 5-16 11-19 22-3 13-2 24 1 36H64c-3-22 4-46 40-58z" fill="#fff"/>' +
-    '<ellipse cx="75" cy="37" rx="10" ry="5.5" transform="rotate(-24 75 37)" fill="#fff"/>' +
-    '<rect x="14" y="97" width="100" height="7" rx="3.500" fill="#ffd23f"/>' +
-    '<rect x="22" y="108" width="84" height="7" rx="3.500" fill="#ffd23f"/>' +
+    '<path d="M104 46c-9 5-16 11-19 22-3 11-2 18 0 27H64c-3-20 4-37 40-49z" fill="#fff"/>' +
+    '<ellipse cx="75" cy="37" rx="10" ry="5.500" transform="rotate(-24 75 37)" fill="#fff"/>' +
+    '</g>' +
+    '<path d="M48 80h14v5a11 11 0 1 1-14 0z" fill="#12233f"/>' +
+    '<path d="M16 91h22a17.500 17.500 0 1 0 34 0h40v13a11 11 0 0 1-11 11H27a11 11 0 0 1-11-11z" fill="#ffd23f"/>' +
+    '<path d="M17 80L8 72M95 80l9-8" stroke="#ffd23f" stroke-width="6" stroke-linecap="round"/>' +
     '</svg>',
   )}`;
   const NAMES = 'PrusaSlicer|Bambu Studio|Orca ?Slicer|Ultimaker Cura|Creality Print';
