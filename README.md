@@ -157,8 +157,11 @@ To test a change, click **Reload** in `about:debugging`, and check it with `npx 
 
 ## Thanks
 
-To [BTran1234's Chrome extension](https://github.com/BTran1234/snapmaker-orca-button), which gave me the idea. This one shares none of its code. The model in the
-screenshots is [Cat bread clip](https://makerworld.com/en/models/1449912-cat-bread-clip) by Laborek 3d, released to the public domain.
+To [BTran1234's Chrome extension](https://github.com/BTran1234/snapmaker-orca-button), which gave me the idea. Someone on Reddit asked
+BTran1234 for a Firefox version, and after waiting 5 days I decided to build my own, with thanks to [Claude](https://claude.com/claude-code). It shares
+none of the original's code.
+
+The model in the screenshots is [Cat bread clip](https://makerworld.com/en/models/1449912-cat-bread-clip) by Laborek 3d, released to the public domain.
 
 ## Licence
 
