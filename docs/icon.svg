@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="28" fill="#1b6fb5"/>
+  <!-- the orca, leaping out of the print bed -->
+  <path d="M30 104C24 70 34 38 66 24c16-7 33-4 41 7 4 6 3 12-3 15-9 5-16 11-19 22-3 13-2 24 1 36z" fill="#12233f"/>
+  <path d="M47 50C38 44 27 45 16 54c10 1 18 6 24 13z" fill="#12233f"/>
+  <path d="M104 46c-9 5-16 11-19 22-3 13-2 24 1 36H64c-3-22 4-46 40-58z" fill="#fff"/>
+  <ellipse cx="75" cy="37" rx="10" ry="5.5" transform="rotate(-24 75 37)" fill="#fff"/>
+  <!-- layer lines -->
+  <rect x="14" y="97" width="100" height="7" rx="3.500" fill="#ffd23f"/>
+  <rect x="22" y="108" width="84" height="7" rx="3.500" fill="#ffd23f"/>
+</svg>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="color-scheme" content="light dark">
+  <title>Oh Snap. An Orca.</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --paper: light-dark(#ffffff, #12233f);
+      --ink: light-dark(#12233f, #ffffff);
+      --link: light-dark(#1b6fb5, #ffffff);
+      --focus: light-dark(#1b6fb5, #ffffff);
+    }
+    [hidden] { display: none !important; }
+    body {
+      box-sizing: border-box;
+      width: 280px;
+      margin: 0;
+      padding: 16px;
+      background: var(--paper);
+      color: var(--ink);
+      font: 14px/1.4 system-ui, sans-serif;
+    }
+    h1 { margin: 0 0 14px; font-size: 16px; line-height: 1.25; }
+    .setting {
+      display: grid;
+      grid-template-columns: 18px 1fr;
+      gap: 3px 10px;
+      margin-bottom: 14px;
+    }
+    .setting input { width: 18px; height: 18px; margin: 1px 0 0; accent-color: #1b6fb5; }
+    .setting label { font-weight: 600; }
+    .setting p { grid-column: 2; margin: 0; font-size: 13px; }
+    #access { margin: 0 0 14px 28px; }
+    #access p { margin: 0 0 8px; }
+    button {
+      min-height: 34px;
+      padding: 6px 12px;
+      border: 1px solid #ffffff;
+      border-radius: 6px;
+      background: #1b6fb5;
+      color: #ffffff;
+      font: inherit;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    button:hover { background: #12233f; }
+    a { color: var(--link); }
+    :focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+  </style>
+</head>
+<body>
+  <h1>Oh Snap. An Orca.</h1>
+
+  <div class="setting">
+    <input type="checkbox" id="redirect" aria-describedby="redirect-note" checked>
+    <label for="redirect">Open models in Snapmaker Orca</label>
+    <p id="redirect-note">Untick to bring back the original slicer buttons on Printables and MakerWorld.</p>
+  </div>
+
+  <div class="setting">
+    <input type="checkbox" id="modelOnly" aria-describedby="modelOnly-note" checked>
+    <label for="modelOnly">MakerWorld: model only, without Bambu settings</label>
+    <p id="modelOnly-note">Downloads an STL, or a 3MF if there are several parts or colours.</p>
+  </div>
+
+  <div id="access" hidden>
+    <p>Firefox has not allowed this yet.</p>
+    <button type="button" id="allow">Allow MakerWorld downloads</button>
+  </div>
+
+  <a href="https://github.com/mversion/oh-snap-an-orca#readme" target="_blank" rel="noreferrer">Help and setup</a>
+
+  <script src="popup.js"></script>
+</body>
+</html>

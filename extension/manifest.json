@@ -1,0 +1,68 @@
+{
+  "manifest_version": 3,
+  "name": "Oh Snap. An Orca.",
+  "version": "1.0.0",
+  "description": "Opens 3D models from Printables, Thingiverse and MakerWorld in Snapmaker Orca on your computer.",
+  "homepage_url": "https://github.com/mversion/oh-snap-an-orca",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "oh-snap-an-orca@mversion.github.io",
+      "strict_min_version": "142.0",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    }
+  },
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "action": {
+    "default_title": "Oh Snap. An Orca.",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    }
+  },
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://api.thingiverse.com/*",
+    "https://cdn.thingiverse.com/*",
+    "https://makerworld.bblmw.com/*"
+  ],
+  "background": {
+    "scripts": ["model.js", "background.js"]
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://*.thingiverse.com/*"],
+      "js": ["thingiverse.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "matches": ["https://*.printables.com/*", "https://*.makerworld.com/*"],
+      "js": ["intercept.js"],
+      "run_at": "document_start",
+      "world": "MAIN",
+      "all_frames": true
+    },
+    {
+      "matches": ["https://*.printables.com/*", "https://*.thingiverse.com/*", "https://*.makerworld.com/*"],
+      "js": ["sites.js"],
+      "css": ["page.css"],
+      "run_at": "document_start",
+      "all_frames": true
+    },
+    {
+      "matches": ["https://*.printables.com/*", "https://*.makerworld.com/*"],
+      "js": ["labels.js"],
+      "run_at": "document_start"
+    }
+  ]
+}
