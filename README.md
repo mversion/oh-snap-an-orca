@@ -5,6 +5,8 @@
 A Firefox add-on that opens 3D models from **MakerWorld**, **Printables** and **Thingiverse** in **Snapmaker Orca**, and
 leaves Bambu Studio's print settings behind on the way.
 
+<a href="https://addons.mozilla.org/firefox/addon/oh-snap-an-orca/"><img src="docs/get-the-addon.svg" width="172" alt="Get the add-on for Firefox"></a>
+
 | Site | What you get |
 | --- | --- |
 | MakerWorld | **Open in Bambu Studio** becomes **Open in Snapmaker Orca**. You get just the model, as an STL or a tidied 3MF, without Bambu's print settings |
@@ -24,15 +26,11 @@ Unofficial. Not made or endorsed by Snapmaker, Bambu Lab, Prusa, MakerBot or Moz
 You need Firefox 142 or newer and [Snapmaker Orca](https://github.com/Snapmaker/OrcaSlicer/releases). Everything here was
 checked on Windows 11 with Snapmaker Orca 2.4.3.
 
-<!-- install -->
-The add-on is on its way to Mozilla's add-on site. Until it's there, you can load it by hand:
+1. Open [Oh Snap. An Orca. on Firefox Add-ons](https://addons.mozilla.org/firefox/addon/oh-snap-an-orca/) and click **Add to Firefox**.
+2. Confirm with **Add**.
+3. Reload any model pages you already have open.
 
-1. Download this repository (**Code > Download ZIP**) and unzip it.
-2. Open `about:debugging#/runtime/this-firefox` in Firefox and click **Load Temporary Add-on**.
-3. Choose `extension/manifest.json`, then reload any model pages you already have open.
-
-Firefox removes a temporary add-on when it closes.
-<!-- /install -->
+Firefox keeps the add-on up to date by itself.
 
 ## MakerWorld, step by step
 
@@ -153,7 +151,8 @@ Notes for anyone building something similar:
   test upgrades as well as fresh installs.
 - **Thingiverse's file list needs a sign-in token**, so a separate request gets a 401. The add-on listens for the list the page has already loaded and never reads the token.
 
-To test a change, click **Reload** in `about:debugging`, and check it with `npx web-ext lint -s extension`.
+To try your own changes, open `about:debugging#/runtime/this-firefox`, click **Load Temporary Add-on** and choose `extension/manifest.json`. Click **Reload**
+there after each change, and check it with `npx web-ext lint -s extension`. Firefox removes a temporary add-on when it closes.
 
 ## Thanks
 
